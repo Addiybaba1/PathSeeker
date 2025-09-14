@@ -1,0 +1,42 @@
+/* Scroll animation styles */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-on-scroll.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Specific animations for different sections */
+.roles-section.animated {
+  transition-delay: 0.1s;
+}
+
+.assessment-preview.animated {
+  transition-delay: 0.2s;
+}
+
+.features-section.animated {
+  transition-delay: 0.3s;
+}
+
+.testimonials-section.animated {
+  transition-delay: 0.4s;
+}
+
+.ps-about-section.animated {
+  transition-delay: 0.5s;
+}
+
+.cta-section.animated {
+  transition-delay: 0.6s;
+}
+
+/* Ensure hero section is always visible */
+.hero {
+  opacity: 1 !important;
+  transform: none !important;
+}

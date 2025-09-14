@@ -1,0 +1,17 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^6.10",
+        "php-openapi/openapi": "^2.0",
+        "google-gemini-php/client": "^2.5",
+        "symfony/http-client": "^7.3",
+        "nyholm/psr7": "^1.8",
+        "psr/http-client": "^1.0",
+        "guzzlehttp/guzzle": "^7.10",
+        "elasticsearch/elasticsearch": "7.17"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
